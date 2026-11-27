@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+biopython
+scikit-learn
+torch
+datasets
+pyarrow
